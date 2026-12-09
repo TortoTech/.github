@@ -25,6 +25,7 @@
 | [torto](https://github.com/TortoTech/torto) | Windows、macOS 与 Android 版小龟阅读，共用 Rust 阅读内核 |
 | [torto-web](https://github.com/TortoTech/torto-web) | Web 端：打开浏览器即可阅读，支持 AI 阅读、翻译与 WebDAV 云同步 |
 | [lab](https://github.com/TortoTech/lab) | 字体搭配实验室：在线对比字体组合与排版效果，提供 Torto 默认阅读字体 |
+| [mathrax](https://github.com/TortoTech/mathrax) | 原生 Rust OpenType `MATH` 数学排版引擎，支持 Presentation MathML 与 LaTeX，输出渲染器无关的 DisplayList 与 SVG（[在线对比](https://tortotech.github.io/mathrax/)） |
 
 ## Projects
 
@@ -33,3 +34,4 @@
 | [torto](https://github.com/TortoTech/torto) | Torto reader for Windows, macOS, and Android, with a shared Rust reading engine |
 | [torto-web](https://github.com/TortoTech/torto-web) | Web: read right in the browser, with AI reading, translation and WebDAV sync |
 | [lab](https://github.com/TortoTech/lab) | FontLab: compare font pairings and typography in the browser, and download Torto's default reading fonts |
+| [mathrax](https://github.com/TortoTech/mathrax) | Native Rust OpenType `MATH` typesetting engine supporting Presentation MathML and LaTeX, outputting renderer-agnostic DisplayList and SVG ([live comparison](https://tortotech.github.io/mathrax/)) |
